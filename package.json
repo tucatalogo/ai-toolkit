@@ -1,0 +1,14 @@
+{
+    "name": "ai-toolkit",
+    "private": true,
+    "description": "Skills de Claude para Tu Catálogo",
+    "type": "module",
+    "scripts": {
+        "check": "node scripts/check.mjs",
+        "prezip": "npm run check",
+        "zip": "node scripts/package.mjs"
+    },
+    "devDependencies": {
+        "archiver": "^8.0.0"
+    }
+}

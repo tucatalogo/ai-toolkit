@@ -15,12 +15,14 @@ diseño muy bonito que no se puede montar le sirve de poco al negocio.
 
 ## Reglas duras
 
-1. **Solo los bloques del catálogo** de `references/bloques.md`, con uno de
-   los estilos listados ahí. No inventes bloques, estilos ni campos.
+1. **Solo los bloques del catálogo** de `references/catalogo.md`, con uno de
+   los estilos listados ahí. No inventes bloques, estilos ni campos. Para
+   banners, dibuja cada estilo como se describe en `references/banners.md`
+   (tamaño, disposición y si lleva texto o no).
 2. **Una sola columna**: los bloques van uno debajo del otro, en el orden
    que elija el negocio. El diseño se piensa primero para celular. Lo único
    que se ve en cuadrícula o en carrusel es lo que trae el propio estilo de
-   un bloque (ej. links en `grid`, banners `v7 Grid asimétrico`).
+   un bloque (ej. links en `grid`, banners `v9 Grid asimétrico`).
 3. **Partes fijas de la página** (no son bloques, no se reordenan):
    - Arriba: encabezado con logo, nombre del negocio, descripción corta e
      íconos de redes sociales.
@@ -28,7 +30,7 @@ diseño muy bonito que no se puede montar le sirve de poco al negocio.
    - Opcional: botón flotante de WhatsApp para pedidos.
    - Abajo: pie de página de Tu Catálogo.
 4. **Diseño global = solo colores y tarjeta de producto** (ver
-   `references/bloques.md`, "Diseño global"). No se elige tipografía global;
+   `references/catalogo.md`, "Diseño global"). No se elige tipografía global;
    solo el bloque de texto tiene selector de fuente (6 fuentes fijas).
 5. **No existe hoy**: formularios (contacto, reservas, suscripción),
    pagos/checkout en línea, cuentas de cliente, menús de navegación
@@ -42,7 +44,7 @@ diseño muy bonito que no se puede montar le sirve de poco al negocio.
 
 Si te piden algo que no existe, **no lo dibujes como si existiera**: dilo en
 una línea y propone el bloque más cercano (ver "Equivalencias" en
-`references/bloques.md`).
+`references/catalogo.md`).
 
 ## Cómo entregar el diseño
 
@@ -51,7 +53,7 @@ Entrega siempre estas dos cosas:
 1. **El mockup** (si estás en una herramienta visual): una columna de
    celular, con encabezado fijo arriba y luego los bloques en orden. Cada
    bloque debe verse como su estilo real, no como una sección inventada.
-   Usa los colores del negocio en los 6 slots de color.
+   Usa los colores del negocio en los 4 colores del catálogo.
 2. **La receta para montarlo**, en tabla, para que el negocio (o el equipo)
    lo arme en el editor sin adivinar:
 
@@ -61,7 +63,7 @@ Entrega siempre estas dos cosas:
    | 2 | Bloque de texto | titleCentered | Título "…", fuente Playfair Display |
    | … | | | |
 
-   Más la configuración global: modo de visualización, los 6 colores
+   Más la configuración global: modo de visualización, los 4 colores
    (hex), diseño de tarjeta de producto y si va barra de búsqueda.
 
 3. Si dejaste algo fuera porque no existe, una sección corta
