@@ -1,0 +1,80 @@
+{
+  "businessName": "Static Boom",
+  "businessDescription": "Static Bloom 🔊\n\n🎸 Instrumentos • 📀 Vinilos, CDs y Cassettes (Compra/Venta) • ⚡ Banda de Rock Alternativo.\n\nEl punto de encuentro de la cultura musical.\n\n🎧 Escucha nuestra música y explora el catálogo aquí 👇",
+  "logoIconUrl": "https://tucatalogo-pro-public-files-bucket.s3.us-east-2.amazonaws.com/large/2825817854.jpg",
+  "socialNetworks": [
+    {
+      "network": "instagram",
+      "url": "https://www.instagram.com/"
+    },
+    {
+      "network": "facebook",
+      "url": "https://www.facebook.com/?locale=es_LA"
+    },
+    {
+      "network": "tiktok",
+      "url": "https://www.tiktok.com/en/"
+    },
+    {
+      "network": "youtube",
+      "url": "https://youtube.com/@https://www.youtube.com/"
+    }
+  ],
+  "stackColors": {
+    "primary": "#E03C41",
+    "emphasis": "#FFD474",
+    "text": "#ffffff",
+    "background": "#455a78"
+  },
+  "displayMode": "catalog",
+  "segments": [
+    {
+      "type": "plain_link",
+      "style": "block",
+      "links": [
+        {
+          "title": "¡Escucha nuestro nuevo single!",
+          "url": "https://music.apple.com/es/new"
+        }
+      ]
+    }
+  ],
+  "products": [
+    {
+      "name": "Guitarra Eléctrica",
+      "price": 160000,
+      "url": "https://static-boom.tucatalogo.co/guitarra-electrica",
+      "imageUrl": "https://tucatalogo-pro-public-files-bucket.s3.us-east-2.amazonaws.com/large/973295442.png"
+    },
+    {
+      "name": "Bajo Eléctrico",
+      "price": 160000,
+      "url": "https://static-boom.tucatalogo.co/bajo-electrico",
+      "imageUrl": "https://tucatalogo-pro-public-files-bucket.s3.us-east-2.amazonaws.com/large/2044001589.png"
+    },
+    {
+      "name": "Guitarra Acústica",
+      "price": 120000,
+      "url": "https://static-boom.tucatalogo.co/guitarra-acustica",
+      "imageUrl": "https://tucatalogo-pro-public-files-bucket.s3.us-east-2.amazonaws.com/large/1576670578.png"
+    },
+    {
+      "name": "Micrófono",
+      "price": 80000,
+      "url": "https://static-boom.tucatalogo.co/microfono",
+      "imageUrl": "https://tucatalogo-pro-public-files-bucket.s3.us-east-2.amazonaws.com/large/3223451228.png"
+    },
+    {
+      "name": "Piano",
+      "price": 170000,
+      "url": "https://static-boom.tucatalogo.co/piano",
+      "imageUrl": "https://tucatalogo-pro-public-files-bucket.s3.us-east-2.amazonaws.com/large/2617127650.png"
+    },
+    {
+      "name": "Pandereta",
+      "price": 50000,
+      "url": "https://static-boom.tucatalogo.co/pandereta",
+      "imageUrl": "https://tucatalogo-pro-public-files-bucket.s3.us-east-2.amazonaws.com/large/2266573536.png"
+    }
+  ]
+}

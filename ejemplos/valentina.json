@@ -1,0 +1,93 @@
+{
+  "businessName": "Valentina",
+  "businessDescription": "Aprende Salsa Caleña a tu ritmo. Talleres grupales, clases personalizadas y shows.",
+  "logoIconUrl": "https://media.tucatalogo.co/custom/1597846976.jpg",
+  "whatsappNumber": "57302218378",
+  "socialNetworks": [
+    {
+      "network": "instagram",
+      "url": "https://instagram.com/tucatalogo_co"
+    },
+    {
+      "network": "tiktok",
+      "url": "https://tiktok.com/@tucatalogo.co"
+    }
+  ],
+  "stackColors": {
+    "primary": "#9D174D",
+    "emphasis": "#BD63D4",
+    "text": "#3F0A22",
+    "background": "#FFF5F8"
+  },
+  "segments": [
+    {
+      "type": "markdown",
+      "content": "# 💃 ¡Taller de Salsa en Bogotá! 🔥\n\n¿Quieres aprender a bailar salsa, mejorar tus pasos y disfrutar de la música latina? ¡Este taller es para ti!\n\nPrepárate para vivir una experiencia llena de ritmo, movimiento y diversión. No importa si estás comenzando o si quieres aprender a bailar en pareja, tenemos un espacio para ti."
+    },
+    {
+      "type": "plain_banner",
+      "style": "v7",
+      "links": [
+        {
+          "title": "Taller de salsa banner",
+          "url": "https://www.tiktok.com/@valientedance/video/7446576052261915909?q=valentina%20salsa%20baile&t=1792178294619",
+          "imageUrl": "https://media.tucatalogo.co/large/3423751284.jpg"
+        }
+      ]
+    },
+    {
+      "type": "markdown",
+      "content": "## 📅 Fecha\n**18 de octubre**\n\n## 📍 Lugar\n**Studio Balando Gozando**\nCalle 40 No. 12-2, Bogotá.\n\n## 🕒 Horarios y modalidades\n\n- **3:00 p. m. | Nivel básico:** Ideal para quienes quieren aprender a bailar salsa desde cero.\n- **4:30 p. m. | Salsa en pareja:** Una clase para aprender, conectar y disfrutar del baile junto a tu pareja.\n\n## 💰 Precios\n\n- **Individual:** $50.000 COP por persona.\n- **En pareja:** $70.000 COP por pareja."
+    },
+    {
+      "type": "plain_link",
+      "style": "block",
+      "links": [
+        {
+          "title": "Inscripción",
+          "url": "https://tucatalogo.co"
+        }
+      ]
+    },
+    {
+      "type": "divider",
+      "style": "space",
+      "size": "sm"
+    },
+    {
+      "type": "plain_text",
+      "style": "titleText",
+      "title": "Clases personalizadas",
+      "text": "Para todos los niveles",
+      "fontFamily": "Poppins"
+    },
+    {
+      "type": "plain_banner",
+      "style": "v10",
+      "links": [
+        {
+          "title": "Clases personalizadas",
+          "imageUrl": "https://media.tucatalogo.co/large/382255895.jpg"
+        }
+      ]
+    },
+    {
+      "type": "divider",
+      "style": "space",
+      "size": "sm"
+    },
+    {
+      "type": "plain_text",
+      "style": "titleCentered",
+      "title": "Apoya mi canal de YouTube",
+      "text": "Hago coreos con mucho amor 💖"
+    },
+    {
+      "type": "media",
+      "style": "embed",
+      "mediaType": "youtube",
+      "displayMode": "single",
+      "link": "https://www.youtube.com/watch?v=0b7iqlziMdI"
+    }
+  ]
+}

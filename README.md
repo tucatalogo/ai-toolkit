@@ -26,12 +26,17 @@ de producto con precio, botones para escribirte por WhatsApp.
 
 ## Ejemplos
 
-Códigos listos para pegar en
-[tucatalogo.co/arma-tu-catalogo](https://tucatalogo.co/arma-tu-catalogo):
+Catálogos de ejemplo armados por el equipo de Tu Catálogo. Cada uno tiene
+su código listo para pegar en
+[tucatalogo.co/arma-tu-catalogo](https://tucatalogo.co/arma-tu-catalogo)
+y la página real para que la abras en tu celular.
 
-| Ejemplo | Negocio |
-|---|---|
-| [`talleres-de-salsa.json`](ejemplos/talleres-de-salsa.json) | Clases y talleres de salsa caleña |
+| | Negocio | Cómo se ve | Código |
+|---|---|---|---|
+| <img src="imagenes/rodri-burger.png" width="180" alt="Catálogo de Rodri Burger"> | **Rodri Burger**<br>Comidas rápidas | Tienda con todos los productos (`catalog`)<br>[rodri-burger.tucatalogo.co](https://rodri-burger.tucatalogo.co) | [`rodri-burger.json`](ejemplos/rodri-burger.json) |
+| <img src="imagenes/pixel-hilo.png" width="180" alt="Catálogo de Pixel & Hilo"> | **Pixel & Hilo**<br>Ropa con diseños de anime y videojuegos | Tienda con todos los productos (`catalog`)<br>[pixel-hilo.tucatalogo.co](https://pixel-hilo.tucatalogo.co) | [`pixel-hilo.json`](ejemplos/pixel-hilo.json) |
+| <img src="imagenes/static-boom.png" width="180" alt="Catálogo de Static Boom"> | **Static Boom**<br>Instrumentos, vinilos y una banda | Tienda con todos los productos (`catalog`)<br>[static-boom.tucatalogo.co](https://static-boom.tucatalogo.co) | [`static-boom.json`](ejemplos/static-boom.json) |
+| <img src="imagenes/valentina.png" width="180" alt="Página de Valentina"> | **Valentina**<br>Talleres de salsa caleña | Página con bloques: texto, banners y video (`segments`)<br>[valentina.tucatalogo.co](https://valentina.tucatalogo.co) | [`valentina.json`](ejemplos/valentina.json) |
 
 ## Qué es Tu Catálogo
 

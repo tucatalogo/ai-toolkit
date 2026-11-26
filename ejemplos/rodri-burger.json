@@ -1,0 +1,78 @@
+{
+  "businessName": "Rodri Burger",
+  "businessDescription": "En Roan-Burger preparamos las hamburguesas más brutales de la zona. Carne 100% jugosa, ingredientes frescos y las papas más crocantes. ¡El verdadero sabor urbano a un clic de distancia!",
+  "logoIconUrl": "https://tucatalogo-pro-public-files-bucket.s3.us-east-2.amazonaws.com/large/2950129633.png",
+  "whatsappNumber": "573249211687",
+  "socialNetworks": [
+    {
+      "network": "instagram",
+      "url": "https://instagram.com/estampalo_co"
+    },
+    {
+      "network": "tiktok",
+      "url": "https://www.tiktok.com/@estampalo_co"
+    },
+    {
+      "network": "youtube",
+      "url": "https://youtube.com/@toniki"
+    }
+  ],
+  "stackColors": {
+    "primary": "#F7B434",
+    "emphasis": "#F7B434",
+    "text": "#ffffff",
+    "background": "#ae2424"
+  },
+  "displayMode": "catalog",
+  "segments": [
+    {
+      "type": "plain_link",
+      "style": "block",
+      "links": [
+        {
+          "title": "Domicilio",
+          "url": "https://estampalo.co/"
+        }
+      ]
+    }
+  ],
+  "products": [
+    {
+      "name": "Perro Caliente",
+      "price": 20000,
+      "url": "https://rodri-burger.tucatalogo.co/perro-caliente",
+      "imageUrl": "https://tucatalogo-pro-public-files-bucket.s3.us-east-2.amazonaws.com/large/1183470022.jpg"
+    },
+    {
+      "name": "Aros de Cebolla",
+      "price": 15000,
+      "url": "https://rodri-burger.tucatalogo.co/aros-de-cebolla",
+      "imageUrl": "https://tucatalogo-pro-public-files-bucket.s3.us-east-2.amazonaws.com/large/2718052145.jpg"
+    },
+    {
+      "name": "Monster Burger",
+      "price": 35000,
+      "priceOffer": 25000,
+      "url": "https://rodri-burger.tucatalogo.co/monster-burger",
+      "imageUrl": "https://tucatalogo-pro-public-files-bucket.s3.us-east-2.amazonaws.com/large/2548577986.png"
+    },
+    {
+      "name": "Alitas BBQ",
+      "price": 30000,
+      "url": "https://rodri-burger.tucatalogo.co/alitas-bbq-2",
+      "imageUrl": "https://tucatalogo-pro-public-files-bucket.s3.us-east-2.amazonaws.com/large/4093865862.jpg"
+    },
+    {
+      "name": "Combo Desvare",
+      "price": 35000,
+      "url": "https://rodri-burger.tucatalogo.co/combo-desvare",
+      "imageUrl": "https://tucatalogo-pro-public-files-bucket.s3.us-east-2.amazonaws.com/large/3526019308.jpg"
+    },
+    {
+      "name": "Combo Parche",
+      "price": 60000,
+      "url": "https://rodri-burger.tucatalogo.co/combo-parche",
+      "imageUrl": "https://tucatalogo-pro-public-files-bucket.s3.us-east-2.amazonaws.com/large/1958533909.jpg"
+    }
+  ]
+}

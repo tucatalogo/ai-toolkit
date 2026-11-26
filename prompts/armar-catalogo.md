@@ -26,8 +26,21 @@ Devuélveme SOLO un JSON válido, sin comentarios, con esta forma:
   "whatsappNumber": "solo dígitos con indicativo, ej. 573001234567 (opcional)",
   "socialNetworks": [{ "network": "instagram", "url": "https://..." }],
   "stackColors": { "primary": "#RRGGBB", "emphasis": "#RRGGBB", "text": "#RRGGBB", "background": "#RRGGBB" },
-  "segments": [ ...bloques en el orden en que se ven... ]
+  "displayMode": "segments | catalog | feed | mix (opcional, por defecto segments)",
+  "segments": [ ...bloques en el orden en que se ven... ],
+  "products": [ ...productos de la tienda (solo con catalog o mix)... ]
 }
+
+Cómo se ve la página según displayMode:
+- segments: solo bloques. Es el más completo.
+- catalog: hasta 2 bloques (solo botones o banners pequeños v1, v2, v3 u
+  v8) y debajo la tienda con todos los productos de "products".
+- feed: hasta 2 bloques de botones o banners pequeños, sin tienda.
+- mix: dos pestañas, Inicio (los bloques) y Tienda (los productos).
+Si el negocio vende varios productos, usa catalog o mix.
+
+Cada producto de "products" (máximo 50):
+{ "name": "máx. 120", "price": 50000, "priceOffer": 45000, "url": "https://... (opcional)", "imageUrl": "https://..." }
 
 Redes permitidas: instagram, tiktok, facebook, whatsapp, youtube, x,
 linkedin, twitch, pinterest, threads.
@@ -40,7 +53,7 @@ Bloques permitidos (no inventes otros, no agregues campos):
    { "type": "plain_product", "style": "v1" a "v5", "products": [{ "name": "máx. 120", "price": 50000, "priceOffer": 45000, "url": "https://... (opcional)", "imageUrl": "https://..." }] }
    Máximo 12 productos por bloque. priceOffer es opcional.
 3. Botones / enlaces:
-   { "type": "plain_link", "style": "list" o "grid", "links": [{ "title": "máx. 120", "url": "https://...", "imageUrl": "https://..." }] }
+   { "type": "plain_link", "style": "block" o "grid", "links": [{ "title": "máx. 120", "url": "https://...", "imageUrl": "https://... (opcional)" }] }
 4. Texto:
    { "type": "plain_text", "style": "titleText" | "titleCentered" | "titleImage", "title": "máx. 200", "text": "máx. 2000", "imageUrl": "https://... (solo con titleImage)" }
 5. Testimonios:
@@ -50,13 +63,14 @@ Bloques permitidos (no inventes otros, no agregues campos):
 7. Separador o espacio:
    { "type": "divider", "style": "line" o "space", "size": "sm" | "md" | "lg" }
 8. Video o publicación de YouTube, TikTok o Instagram:
-   { "type": "media", "style": "1", "mediaType": "youtube" | "tiktok" | "instagram", "displayMode": "single", "link": "https://..." }
+   { "type": "media", "style": "embed", "mediaType": "youtube" | "tiktok" | "instagram", "displayMode": "single", "link": "https://..." }
 9. Texto con formato (markdown):
    { "type": "markdown", "content": "..." }
 
 Reglas:
 - Todas las URLs empiezan por https://.
 - Máximo 20 bloques y 20 elementos por bloque.
+- El buscador solo va con segments o mix.
 - No inventes testimonios: si no te doy ninguno, no pongas ese bloque.
 - Orden recomendado: banner, productos, botones para pedir por WhatsApp.
 - Textos cortos, en español de Colombia, tuteando al cliente.

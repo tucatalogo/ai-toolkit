@@ -1,0 +1,95 @@
+{
+  "businessName": "Pixel & Hilo",
+  "businessDescription": "En Pixel & Hilo fusionamos la cultura pop, el anime y los videojuegos con el mejor diseño textil. Ropa cómoda, con estilo y con mucha actitud para vestir tus pasiones todos los días.",
+  "logoIconUrl": "https://tucatalogo-pro-public-files-bucket.s3.us-east-2.amazonaws.com/large/26752656.jpg",
+  "whatsappNumber": "3028547275",
+  "socialNetworks": [
+    {
+      "network": "instagram",
+      "url": "https://instagram.com/titin_com_co"
+    },
+    {
+      "network": "facebook",
+      "url": "https://www.facebook.com/?locale=es_LA"
+    },
+    {
+      "network": "tiktok",
+      "url": "https://tiktok.com/@titin_com_co"
+    }
+  ],
+  "stackColors": {
+    "primary": "#f0d20f",
+    "emphasis": "#f11e68",
+    "text": "#ffffff",
+    "background": "#805794"
+  },
+  "displayMode": "catalog",
+  "segments": [
+    {
+      "type": "plain_link",
+      "style": "block",
+      "links": [
+        {
+          "title": "Ultima coleccion 👕",
+          "url": "https://titin.com.co/"
+        }
+      ]
+    }
+  ],
+  "products": [
+    {
+      "name": "Saco Pokemon Lucar",
+      "price": 75000,
+      "url": "https://pixel-hilo.tucatalogo.co/saco-pokemon-lucar",
+      "imageUrl": "https://tucatalogo-pro-public-files-bucket.s3.us-east-2.amazonaws.com/large/2756494762.jpg"
+    },
+    {
+      "name": "Camiseta de Kame House Oversize",
+      "price": 50000,
+      "url": "https://pixel-hilo.tucatalogo.co/camiseta-de-kame-house-oversize",
+      "imageUrl": "https://tucatalogo-pro-public-files-bucket.s3.us-east-2.amazonaws.com/large/1826456918.jpg"
+    },
+    {
+      "name": "Camiseta Brolly Dragon Ball Super",
+      "price": 35000,
+      "url": "https://pixel-hilo.tucatalogo.co/camiseta-brolly-dragon-ball-super",
+      "imageUrl": "https://tucatalogo-pro-public-files-bucket.s3.us-east-2.amazonaws.com/large/3044750226.jpg"
+    },
+    {
+      "name": "Camiseta Oversize Deadlock Rebels Ashe y Cassidy · Overwatch",
+      "price": 50000,
+      "url": "https://pixel-hilo.tucatalogo.co/camiseta-oversize-deadlock-rebels-ashe-y-cassidy-overwatch",
+      "imageUrl": "https://tucatalogo-pro-public-files-bucket.s3.us-east-2.amazonaws.com/large/2746724298.jpg"
+    },
+    {
+      "name": "Buzo Oversize ASL Ace Luffy Sabo · Estampa Anime One Piece",
+      "price": 75000,
+      "url": "https://pixel-hilo.tucatalogo.co/buzo-oversize-asl-ace-luffy-sabo-estampa-anime-one-piece",
+      "imageUrl": "https://tucatalogo-pro-public-files-bucket.s3.us-east-2.amazonaws.com/large/3384487404.jpg"
+    },
+    {
+      "name": "Buzo Oversize Gengar · Pokémon",
+      "price": 75000,
+      "url": "https://pixel-hilo.tucatalogo.co/buzo-oversize-gengar-pokemon",
+      "imageUrl": "https://tucatalogo-pro-public-files-bucket.s3.us-east-2.amazonaws.com/large/3661232432.jpg"
+    },
+    {
+      "name": "Buzo Oversize Dandadan Ghosts and Aliens · Dan Da Dan",
+      "price": 75000,
+      "url": "https://pixel-hilo.tucatalogo.co/buzo-oversize-dandadan-ghosts-and-aliens-dan-da-dan",
+      "imageUrl": "https://tucatalogo-pro-public-files-bucket.s3.us-east-2.amazonaws.com/large/866145720.jpg"
+    },
+    {
+      "name": "Buzo Oversize Satoru Gojo · Jujutsu Kaisen",
+      "price": 75000,
+      "url": "https://pixel-hilo.tucatalogo.co/buzo-oversize-satoru-gojo-jujutsu-kaisen",
+      "imageUrl": "https://tucatalogo-pro-public-files-bucket.s3.us-east-2.amazonaws.com/large/1555905752.jpg"
+    },
+    {
+      "name": "Buzo Oversize Maki Zenin · Jujutsu Kaisen",
+      "price": 75000,
+      "url": "https://pixel-hilo.tucatalogo.co/buzo-oversize-maki-zenin-jujutsu-kaisen",
+      "imageUrl": "https://tucatalogo-pro-public-files-bucket.s3.us-east-2.amazonaws.com/large/1345785832.jpg"
+    }
+  ]
+}
